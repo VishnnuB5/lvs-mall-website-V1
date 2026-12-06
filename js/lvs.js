@@ -92,7 +92,6 @@
     document.querySelectorAll('template[data-dc]').forEach(function (t) { LVS.tpls[t.getAttribute('data-dc')] = t.content.childNodes; });
     var r = { name: name, el: el, inst: new LVS.comps[name]({}) };
     LVS.roots.push(r); render(r);
-    if (location.hash) { var target = document.getElementById(location.hash.slice(1)); if (target) target.scrollIntoView(); }
   };
   function fit() { window.LVS_FIT = Math.min(1.19, Math.max(0.3, (document.documentElement.clientWidth - 34) / 1180)); }
   fit(); window.addEventListener('resize', function () { fit(); schedule(); });
